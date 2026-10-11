@@ -8,14 +8,14 @@
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
 
-// Habla con monitor-api por HTTPS validando el certificado contra ISRG Root X1.
+// Habla con monitor-api por HTTPS validando el certificado contra las raices de Let's Encrypt (LE_RAICES).
 // Necesita la hora correcta (si no, el certificado parece "aun no valido").
 static int pedir(const char* metodo, const String& ruta, const String& cuerpo, String& respuesta, bool conAuth) {
   if (!horaOk()) netSincronizarHora(15000);
   if (!horaOk()) { respuesta = "sin hora"; return -1; }
 
   WiFiClientSecure cliente;
-  cliente.setCACert(ISRG_ROOT_X1);
+  cliente.setCACert(LE_RAICES);
   cliente.setTimeout(15);
   HTTPClient http;
   http.setTimeout(15000);

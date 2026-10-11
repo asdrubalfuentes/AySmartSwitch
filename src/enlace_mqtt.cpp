@@ -160,7 +160,7 @@ void mqttIniciar() {
   if (preparado) return;
   canalesFinPulsoCb(alFinDePulso);
   if (cfg.mqttTls) {
-    seguro.setCACert(ISRG_ROOT_X1);
+    seguro.setCACert(LE_RAICES);
     mqtt.setClient(seguro);
   } else {
     mqtt.setClient(plano);

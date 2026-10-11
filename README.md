@@ -63,7 +63,7 @@ Guardar una copia de esa clave fuera del repositorio: si se pierde, hay que refl
 
 ## Seguridad
 
-- HTTPS y MQTT/TLS validan el certificado contra ISRG Root X1 (Let's Encrypt).
+- HTTPS y MQTT/TLS validan el certificado contra las raíces de Let's Encrypt: ISRG Root X1, Root YR y Root YE (`src/certs.h`).
 - Por equipo hay usuario y clave MQTT propios; la clave solo se guarda en el equipo y como hash en el servidor.
 - El servidor ya incluye los ganchos `/api/mqtt/auth` y `/api/mqtt/acl` para cerrar el broker EMQX
   (cada equipo solo publica y escucha dentro de su propio árbol).
