@@ -1,5 +1,7 @@
 # aySmartSwitch con ESP32-C3 SuperMini — control de apertura de puertas y portones
 
+> 🇬🇧 English version: [ESP32-C3-SuperMini.en.md](ESP32-C3-SuperMini.en.md)
+
 ![Esquema de conexión](esquema-puerta-esp32c3.svg)
 
 La placa **ESP32-C3 SuperMini** (4 MB, WiFi, USB-C nativo) corre el mismo firmware v2 que el ESP32-WROOM-32.
